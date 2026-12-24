@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 4.0.4
+  version: "4.2.0"
 
 package:
   name: r-bimets
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://cran.r-project.org/src/contrib/bimets_${{ version }}.tar.gz
-  sha256: b4f68fb83b9759684890888ebab78933adc9ca7ec7392ee098e8a080719054da
+  sha256: 3eb67ffe4c8d31da358deba2ed7ac442cb8ca2b287bcef79e7adf7d952471652
 
 build:
   noarch: generic
